@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Section</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      border: 2px solid #bff804;
+      padding: 30px;
+      max-width: 800px;
+      margin: auto;
+      background-color: #fff;
+    }
+
+    .card {
+      border: 2px solid #c8f501;
+      padding: 25px;
+      width: 200px;
+      text-align: center;
+      background-color: #f9f9f9;
+    }
+
+    .pro {
+      padding: 45px 25px;
+      background-color: #e3f2fd;
+      border-color: #0a9113;
+    }
+
+    h2 {
+      margin: 0 0 15px;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+
+    /* Media Query for Mobile */
+    @media (max-width: 700px) {
+      .container {
+        flex-direction: column;
+      }
+      .card {
+        width: 100%;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">
+      <h2>Basic</h2>
+      <div class="price">Rs 0</div>
+      <p>1 Project</p>
+    </div>
+
+    <div class="card pro">
+      <h2>Pro</h2>
+      <div class="price">Rs 499</div>
+      <p>10 Projects</p>
+      <p>Email Support</p>
+    </div>
+
+    <div class="card">
+      <h2>Team</h2>
+      <div class="price">Rs 999</div>
+      <p>Unlimited</p>
+    </div>
+  </div>
+
+</body>
+</html>
